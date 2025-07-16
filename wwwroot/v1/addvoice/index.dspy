@@ -1,0 +1,11 @@
+debug(f'{params_kw=}')
+try:
+	speaker = params_kw.speaker
+	ref_audio = params_kw.ref_voice
+	ref_text = params_kw.ref_text
+	await add_voice(speaker, ref_audio, ref_text)
+	return UiMessage(title='Success', message='add voice success')
+except Exception as e:
+	exception(f'{e=}')
+	return UiError(title='Error', message='add voice error')
+

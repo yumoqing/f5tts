@@ -1,0 +1,7 @@
+# normal mode
+debug(f'{params_kw=}')
+speaker = params_kw.speaker or 'main'
+path = await infer(params_kw.prompt, speaker)
+ret = entire_url(f'/idfile?path={path}')
+debug(f'inference/index.dspy:return url={ret}')
+return ret

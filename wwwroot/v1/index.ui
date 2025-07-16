@@ -1,0 +1,8 @@
+{
+	"widgettype":"MdWidget",
+	"options":{
+		"height":"100%",
+		"width":"100%",
+		"md_url":"{{entire_url('index.md')}}"
+	}
+}

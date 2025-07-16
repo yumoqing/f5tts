@@ -1,0 +1,16 @@
+[Unit]
+Wants=systemd-networkd.service
+
+[Service]
+User=ymq
+Group=ymq
+WorkingDirectory=/share/ymq/run/f5tts
+Type=forking
+ExecStart=/share/ymq/run/f5tts/start.sh
+ExecStop=/share/ymq/run/f5tts/stop.sh
+StandardOutput=append:/var/log/f5tts/f5tts.log
+StandardError=append:/var/log/f5tts/f5tts.log
+SyslogIdentifier=f5tts
+
+[Install]
+WantedBy=multi-user.target
