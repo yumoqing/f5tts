@@ -1,4 +1,3 @@
-debug('params_keys=%s' % sorted(params_kw.keys()))
 async def g():
 	speaker = params_kw.speaker or 'main'
 	async for d in inference_stream(params_kw.prompt, speaker):

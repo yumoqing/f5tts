@@ -1,4 +1,3 @@
-debug('params_keys=%s' % sorted(params_kw.keys()))
 try:
 	speaker = params_kw.speaker
 	ref_audio = params_kw.ref_voice
