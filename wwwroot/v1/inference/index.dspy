@@ -1,5 +1,5 @@
 # normal mode
-debug(f'{params_kw=}')
+debug('params_keys=%s' % sorted(params_kw.keys()))
 speaker = params_kw.speaker or 'main'
 path = await infer(params_kw.prompt, speaker)
 ret = entire_url(f'/idfile?path={path}')
